@@ -2,6 +2,8 @@
 
 # Mitchell D Chess
 
+**[Play in your browser](https://mitchell-d00.github.io/Mitchell-D-Chess-/)**
+
 A complete chess game in a single HTML file. Play the computer at 65 levels
 from beginner through neural analysis, play a friend on the same screen, or watch two
 computers play each other. A 38-lesson tutorial takes you from how the pieces
@@ -13,10 +15,6 @@ it also runs offline once saved.
 ## Play
 
 Open `index.html` in any browser. There is nothing to install or build.
-
-To put it online, turn on GitHub Pages for this repository (Settings → Pages →
-deploy from the `main` branch, root folder). The game will be served at
-`https://<your-username>.github.io/<repo-name>/`.
 
 Settings, setup choices and tutorial progress are saved in the browser.
 
